@@ -13,7 +13,7 @@ A finance or sales manager needs to know which segments, products and markets dr
 - **Cleaning:** The cleaned data is in `Financial_Sample_Cleaned.xlsx`. Date fields were split into Month Number, Month Name and Year. Transactions with no discount have a blank Discount Band.
 
 ## Tools Used
-Power BI, DAX, Excel
+Power BI (6-page report, slicers, page navigation), DAX, Excel
 
 ## Key Measures (DAX)
 | Measure | DAX |
@@ -41,14 +41,31 @@ The dashboard also includes month-over-month sales %, sales month-to-date and ye
 - Set a cap on High-band discounts, since they earn roughly half the margin of Low-band discounts.
 - Look at growing Channel Partners, since each dollar sold there is far more profitable.
 
-## Dashboard Preview
-![Segment profitability](segment_profitability.png)
+## Dashboard Pages
+The report has 6 pages with navigation buttons and slicers (segment, product, country, year).
+
+**1. Executive Summary:** headline KPIs, sales and profit trend, and sales by segment, product and country.
+![Executive Summary](Screenshot%202026-09-17%20161015.png)
+
+**2. Segment & Profitability:** sales, profit and margin by segment, with a profitable / loss-making flag.
+![Segment and Profitability](Screenshot%202026-09-17%20161030.png)
+
+**3. Product Performance:** sales, margin and sales rank for each of the 6 products.
+![Product Performance](Screenshot%202026-09-17%20161048.png)
+
+**4. Geography:** sales and profit by country.
+![Geography](Screenshot%202026-09-17%20161106.png)
+
+**5. Discounting & Pricing Analysis:** discount rate by band, and discount against profit for each segment.
+![Discounting and Pricing Analysis](Screenshot%202026-09-17%20161205.png)
+
+**6. Time Trends:** month-over-month sales, plus month-to-date and year-to-date sales.
+![Time Trends](Screenshot%202026-09-17%20161221.png)
 
 ## Files in this repository
 | File | Description |
 |------|-------------|
 | `Financial Analysis Project.pbix` | Power BI dashboard (open with Power BI Desktop) |
-| `Financial Power BI Project (2).pdf` | PDF walkthrough of each measure and visual |
 | `Financial_Sample_Cleaned.xlsx` | Cleaned dataset used in the dashboard |
 
 ## Author
