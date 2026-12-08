@@ -45,22 +45,22 @@ The dashboard also includes month-over-month sales %, sales month-to-date and ye
 The report has 6 pages with navigation buttons and slicers (segment, product, country, year).
 
 **1. Executive Summary:** headline KPIs, sales and profit trend, and sales by segment, product and country.
-![Executive Summary](Screenshot%202026-09-17%20161015.png)
+![Executive Summary](01_executive_summary.png)
 
 **2. Segment & Profitability:** sales, profit and margin by segment, with a profitable / loss-making flag.
-![Segment and Profitability](Screenshot%202026-09-17%20161030.png)
+![Segment and Profitability](02_Segment_Profitability.png)
 
 **3. Product Performance:** sales, margin and sales rank for each of the 6 products.
-![Product Performance](Screenshot%202026-09-17%20161048.png)
+![Product Performance](03_Product_Performance.png)
 
 **4. Geography:** sales and profit by country.
-![Geography](Screenshot%202026-09-17%20161106.png)
+![Geography](04_Geography.png)
 
 **5. Discounting & Pricing Analysis:** discount rate by band, and discount against profit for each segment.
-![Discounting and Pricing Analysis](Screenshot%202026-09-17%20161205.png)
+![Discounting and Pricing Analysis](05_Discounting_Pricing.png)
 
 **6. Time Trends:** month-over-month sales, plus month-to-date and year-to-date sales.
-![Time Trends](Screenshot%202026-09-17%20161221.png)
+![Time Trends](06_Time_Trends.png)
 
 ## Files in this repository
 | File | Description |
